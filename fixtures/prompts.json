@@ -1,0 +1,42 @@
+[
+  {
+    "id": "water_cycle_001",
+    "category": "summarization",
+    "prompt": "Summarize the water cycle in 2 sentences."
+  },
+  {
+    "id": "flatten_list_001",
+    "category": "coding",
+    "prompt": "Write a Python one-liner to flatten a list of lists."
+  },
+  {
+    "id": "sentiment_001",
+    "category": "classification",
+    "prompt": "Is the following review positive or negative? 'The product broke after one day, very disappointed.' Answer in one word."
+  },
+  {
+    "id": "rest_api_001",
+    "category": "explanation",
+    "prompt": "Explain what a REST API is in one short paragraph for a complete beginner."
+  },
+  {
+    "id": "sort_algorithm_001",
+    "category": "coding",
+    "prompt": "Explain the difference between bubble sort and merge sort in 3 bullet points."
+  },
+  {
+    "id": "capital_001",
+    "category": "factual",
+    "prompt": "What is the capital of Japan and what is it known for? Answer in 2 sentences."
+  },
+  {
+    "id": "haiku_ai_001",
+    "category": "creative",
+    "prompt": "Write a haiku about artificial intelligence."
+  },
+  {
+    "id": "regex_email_001",
+    "category": "coding",
+    "prompt": "Write a Python regex pattern to validate an email address. Show only the pattern string."
+  }
+]
